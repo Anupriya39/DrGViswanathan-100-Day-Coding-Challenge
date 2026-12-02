@@ -134,13 +134,13 @@ For the next 100 days, I aim to:
 | Day 76 | Delete Node in a Linked List | Medium | Linked List | ✅ |
 | Day 77 | Sum of Square Numbers | Medium | Number theory | ✅ |
 | Day 77 | Min Stack | Medium | Stack | ✅ |
-| Day 78 | Two Sum | Easy | Arrays |  |
-| Day 79 | Implement Queue using Stacks | Easy | Stack |  |
-| Day 79 | Contains Duplicate | Easy | Arrays |  |
-| Day 80 | Valid Parentheses | Easy | Stack |  |
-| Day 81 | Best Time to Buy and Sell Stock | Easy | Arrays |  |
-| Day 81 | Evaluate Reverse Polish Notation | Medium | Stack |  |
-| Day 82 | Find Greatest Common Divisor of Array | Easy | Arrays |  |
+| Day 78 | Two Sum | Easy | Arrays |✅  |
+| Day 79 | Implement Queue using Stacks | Easy | Stack | ✅ |
+| Day 79 | Contains Duplicate | Easy | Arrays |✅  |
+| Day 80 | Valid Parentheses | Easy | Stack |  ✅|
+| Day 81 | Best Time to Buy and Sell Stock | Easy | Arrays | ✅ |
+| Day 81 | Evaluate Reverse Polish Notation | Medium | Stack |  ✅|
+| Day 82 | Find Greatest Common Divisor of Array | Easy | Arrays | ✅ |
 | Day 83 | Valid Parenthesis String | Medium | Stack |  |
 | Day 83 | Pascal's Triangle II | Easy | Arrays |  |
 | Day 84 | Minimum Remove to Make Valid Parentheses | Medium | Stack |  |
@@ -186,7 +186,7 @@ Each day's folder contains:
 
 ## 🔥 Challenge Progress
 
-**Day 72/100 ✅**
+**Day 82/100 ✅**
 
 One problem at a time. One day at a time. 🚀
 
