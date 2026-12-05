@@ -141,9 +141,9 @@ For the next 100 days, I aim to:
 | Day 81 | Best Time to Buy and Sell Stock | Easy | Arrays | ✅ |
 | Day 81 | Evaluate Reverse Polish Notation | Medium | Stack |  ✅|
 | Day 82 | Find Greatest Common Divisor of Array | Easy | Arrays | ✅ |
-| Day 83 | Valid Parenthesis String | Medium | Stack |  |
-| Day 83 | Pascal's Triangle II | Easy | Arrays |  |
-| Day 84 | Minimum Remove to Make Valid Parentheses | Medium | Stack |  |
+| Day 83 | Valid Parenthesis String | Medium | Stack | ✅ |
+| Day 83 | Pascal's Triangle II | Easy | Arrays | ✅ |
+| Day 84 | Minimum Remove to Make Valid Parentheses | Medium | Stack |  ✅|
 | Day 85 | Majority Element | Easy | Arrays |  |
 | Day 85 | Longest Valid Parentheses | Hard | Stack |  |
 | Day 86 | Search Insert Position | Easy | Arrays |  |
