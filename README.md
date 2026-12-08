@@ -144,11 +144,11 @@ For the next 100 days, I aim to:
 | Day 83 | Valid Parenthesis String | Medium | Stack | ✅ |
 | Day 83 | Pascal's Triangle II | Easy | Arrays | ✅ |
 | Day 84 | Minimum Remove to Make Valid Parentheses | Medium | Stack |  ✅|
-| Day 85 | Majority Element | Easy | Arrays |  |
-| Day 85 | Longest Valid Parentheses | Hard | Stack |  |
-| Day 86 | Search Insert Position | Easy | Arrays |  |
-| Day 87 | Basic Calculator | Hard | Stack |  |
-| Day 87 | Move Zeroes | Easy | Arrays |  |
+| Day 85 | Majority Element | Easy | Arrays | ✅ |
+| Day 85 | Longest Valid Parentheses | Hard | Stack | ✅ |
+| Day 86 | Search Insert Position | Easy | Arrays | ✅ |
+| Day 87 | Basic Calculator | Hard | Stack | ✅ |
+| Day 87 | Move Zeroes | Easy | Arrays | ✅ |
 | Day 88 | Implement Stack using Queues | Easy | Queue |  |
 | Day 89 | Rotate Array | Medium | Arrays |  |
 | Day 89 | Binary Tree Inorder Traversal | Easy | Binary tree |  |
