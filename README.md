@@ -149,15 +149,15 @@ For the next 100 days, I aim to:
 | Day 86 | Search Insert Position | Easy | Arrays | ✅ |
 | Day 87 | Basic Calculator | Hard | Stack | ✅ |
 | Day 87 | Move Zeroes | Easy | Arrays | ✅ |
-| Day 88 | Implement Stack using Queues | Easy | Queue |  |
-| Day 89 | Rotate Array | Medium | Arrays |  |
-| Day 89 | Binary Tree Inorder Traversal | Easy | Binary tree |  |
-| Day 90 | Find First and Last Position of Element in Sorted Array | Medium | Arrays |  |
-| Day 91 | Path Sum | Easy | Binary tree |  |
-| Day 91 | Maximum Subarray | Medium | Arrays |  |
-| Day 92 | Minimum Depth of Binary Tree | Easy | Binary tree |  |
-| Day 93 | Number of Subarrays With LCM Equal to K | Medium | Arrays |  |
-| Day 93 | Sum of Left Leaves | Easy | Binary tree |  |
+| Day 88 | Implement Stack using Queues | Easy | Queue | ✅ |
+| Day 89 | Rotate Array | Medium | Arrays | ✅ |
+| Day 89 | Binary Tree Inorder Traversal | Easy | Binary tree | ✅ |
+| Day 90 | Find First and Last Position of Element in Sorted Array | Medium | Arrays | ✅|
+| Day 91 | Path Sum | Easy | Binary tree | ✅ |
+| Day 91 | Maximum Subarray | Medium | Arrays | ✅ |
+| Day 92 | Minimum Depth of Binary Tree | Easy | Binary tree | ✅ |
+| Day 93 | Number of Subarrays With LCM Equal to K | Medium | Arrays | ✅ |
+| Day 93 | Sum of Left Leaves | Easy | Binary tree | ✅ |
 | Day 94 | Kth Largest Element in an Array | Medium | Arrays |  |
 | Day 95 | Diameter of Binary Tree | Easy | Binary tree |  |
 | Day 95 | Find the Duplicate Number | Medium | Arrays |  |
@@ -186,7 +186,7 @@ Each day's folder contains:
 
 ## 🔥 Challenge Progress
 
-**Day 82/100 ✅**
+**Day 93/100 ✅**
 
 One problem at a time. One day at a time. 🚀
 
